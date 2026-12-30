@@ -1,0 +1,66 @@
+---
+id: "RAW_3a1b0d8ff9"
+title: "NASA 哈勃望远镜发现恒星正在剥离行星大气层 - NASA Science"
+url: "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+source: "science.nasa.gov"
+category: "Business_Tech"
+type: "ARTICLE"
+published_at: "2026-12-24T18:00:00.000Z"
+score: 92
+read_time_min: 4
+---
+
+# NASA 哈勃望远镜发现恒星正在剥离行星大气层 - NASA Science
+
+> NASA 称，哈勃在 DS Tucanae A b 附近观测到向恒星流动的氢气，研究团队以恒星磁场引导逸散大气解释这些信号。
+
+## 核心要点
+
+- **紫外光谱显示氢气正以每秒约 100 至 400 公里流向宿主恒星**：研究团队在 DS Tucanae A b 前后均发现了氢气的信号。
+- **恒星磁场导流是团队给出的模型解释**：向内流动与研究团队原先对恒星风的预期不同，团队将光谱与磁场模型作了比较。
+- **质量流失速率是估算且可能变化**：估算为每十亿年超过四个地球质量，恒星老化等因素可能让速率下降。
+
+## 正文
+
+![](https://media.bestblogs.dev/20261224162019_STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg)
+
+[https://science.nasa.gov/asset/hubble/ds-tucanae-a-system-artists-concept/](https://science.nasa.gov/asset/hubble/ds-tucanae-a-system-artists-concept/)
+
+This artist’s concept of exoplanet DS Tucanae A b shows how its atmosphere is being stripped and siphoned by its host star. Gas removed from the planet falls inward and then splits, flowing toward the star’s magnetic poles along magnetic field lines.
+
+Artwork: NASA, ESA, Ralf Crawford (STScI)
+
+Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space. Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.
+
+The finding, published Thursday in [Nature Astronomy](https://www.nature.com/articles/s41550-026-03038-7), illustrates the extreme environments that planets can be exposed to in their early lives. It also demonstrates the role that stellar magnetic fields can play in shaping the early evolution of some planetary systems.
+
+The planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers). Its host star, DS Tuc A, is a young, Sun-like star located only about 140 light-years from Earth. When NASA’s TESS (Transiting Exoplanet Survey Satellite) discovered DS Tuc A b in 2019 through the [transit method](https://science.nasa.gov/universe/glossary/#transit), astronomers recognized that it would be a perfect target to look for signs of atmospheric escape due to its close orbit around an active star.
+
+A team led by lead author Leonardo dos Santos, associate astronomer at the Space Telescope Science Institute, first observed DS Tuc A b with Hubble in 2020. Hubble’s ability to observe ultraviolet light and obtain high-resolution [spectra](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-spectroscopy/) were critical to the study. Ultraviolet light allowed the team to study the planet’s upper atmosphere and determine the motion of any escaping hydrogen gas.
+
+“When I analyzed that data, I realized that there was something interesting happening, but we didn’t know exactly what it was. So, we applied for more Hubble time to observe more transits. And with more observations came more questions. We spent a few years trying to make heads or tails of what we were observing,” said dos Santos.
+
+The puzzle was that the observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second). The team expected to see gas flowing outward under the influence of the star’s winds, not inward.
+
+They also detected signs of hydrogen gas both preceding and following the planet. After comparing the data to models created by co-author Andres Presa of Leiden University, Netherlands, the team concluded that the best way to explain the observations was if the planet’s escaping atmosphere was being trapped by the star’s [magnetic field](https://science.nasa.gov/universe/glossary/#magnetic-field) lines and funneled toward the star. Much like Earth’s magnetic field, stars like DS Tuc A have both a north and south magnetic pole. But because the star is made of plasma, and is young and active, its magnetic field gets more complicated. Some of its magnetic field lines loop from one pole to the other, some make smaller loops on its surface, and other lines curve outward into space.
+
+“You need a strong atmospheric outflow from the planet to make its way inward until it intersects and is captured by the star’s magnetic field,” said dos Santos. The gas then streams along those field lines and is swallowed into the star.
+
+Researchers estimate that the planet may be losing material at a rate of more than four Earth masses per 1 billion years. Considering that the planet is less than 15 times the mass of Earth, this might suggest an eventual total evaporation of the massive atmosphere, leaving only a dense, rocky core. However, the evaporation rate is likely to slow down as the star ages and becomes less active, and the planet’s atmosphere gets more [metal](https://science.nasa.gov/universe/glossary/#metal)-rich due to the loss of hydrogen.
+
+The team has a new Hubble program to study additional planetary systems to look for similar signs. “There are some initial indications from this survey we’re conducting with Hubble that a lot of planets have these escaping atmospheres. This might become something of a pattern,” said co-author Parke Loyd, a research scientist at Eureka Scientific.
+
+*The Hubble Space Telescope has been operating for more than three decades and continues to make ground-breaking discoveries that shape our fundamental understanding of the universe. Hubble is a project of international cooperation between NASA and ESA (European Space Agency). NASA’s Goddard Space Flight Center in Greenbelt, Maryland, manages the telescope and mission operations. Lockheed Martin Space also supports mission operations at Goddard. The Space Telescope Science Institute in Baltimore, which is operated by the Association of Universities for Research in Astronomy, conducts Hubble science operations for NASA.*
+
+Facebook logo
+
+[@NASAHubble](https://facebook.com/NASAHubble)
+
+[@NASAHubble](https://x.com/NASAHubble)
+
+Instagram logo
+
+[@NASAHubble](https://instagram.com/NASAHubble)
+
+---
+原文链接：https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/

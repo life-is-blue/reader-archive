@@ -1,0 +1,42 @@
+name: Daily Cold-Tier Markdown Archive
+
+on:
+  schedule:
+    # Run once daily at 02:15 UTC (1 clean commit/day max)
+    - cron: '15 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+
+      - name: Sync new curated Markdown articles from Reader hot tier
+        env:
+          READER_BASE_URL: https://pipeline.cloud.run
+          READER_ARCHIVE_SECRET: ${{ secrets.READER_ARCHIVE_SECRET }}
+        run: node scripts/sync-from-reader.mjs
+
+      - name: Commit & push if new articles were archived
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No new articles to archive today."
+            exit 0
+          fi
+          git config user.name "reader-archiver[bot]"
+          git config user.email "reader-archiver[bot]@users.noreply.github.com"
+          git add -A
+          DATE=$(date -u +%Y-%m-%d)
+          git commit -m "archive($DATE): sync curated Markdown from Reader hot tier"
+          git push origin main
