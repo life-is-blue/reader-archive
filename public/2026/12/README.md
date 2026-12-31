@@ -1,9 +1,18 @@
-# Reader Archive · 2026-12 (551 篇)
+# Reader Archive · 2026-12 (560 篇)
 
 | 日期 | 标题 | 来源 | 评分 | 原文 |
 | :--- | :--- | :--- | :---: | :---: |
+| 2026-12-30 | [Quoting Helen Toner](./RSS_05f2e87fce12.md) | Simon Willison's Weblog | — | [↗](https://simonwillison.net/2026/Dec/30/helen-toner/) |
+| 2026-12-30 | [Shrooms.md – recreational drugs for your agent](./RSS_1f71e3854dd5.md) | Hacker News Best | — | [↗](https://github.com/xraymemory/shrooms.md) |
+| 2026-12-30 | [SpaceX used Anthropic AI to train Grok](./RSS_2eedc39aae22.md) | Hacker News Best | — | [↗](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) |
 | 2026-12-30 | [Jarvis](./RSS_6ab88be4c35c.md) | Simon Willison's Weblog | — | [↗](https://simonwillison.net/2026/Dec/30/jarvis/) |
+| 2026-12-30 | [How LLMs work, an intuitive and visual guide](./RSS_705a67ce31a5.md) | Hacker News Best | — | [↗](https://www.jonathanlhuang.com/llms/) |
+| 2026-12-30 | [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](./RSS_7d665f009faa.md) | Hacker News Best | — | [↗](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) |
+| 2026-12-30 | [A list of websites that are closed for the holidays](./RSS_7fe94fd60f5f.md) | Hacker News Best | — | [↗](https://www.adriankrebs.ch/blog/holiday-shutdowns/) |
 | 2026-12-30 | [Quoting Amos Wenger](./RSS_8637316a3411.md) | Simon Willison's Weblog | — | [↗](https://simonwillison.net/2026/Dec/30/amos-wenger/) |
+| 2026-12-30 | [Ladybird is now available for Windows](./RSS_d0e6d8e272db.md) | Hacker News Best | — | [↗](https://ladybird.org/posts/windows-alpha/) |
+| 2026-12-30 | ['I'd like to speak to a human.' In California, that will soon be a right](./RSS_f0c03c4471dc.md) | Hacker News Best | — | [↗](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/) |
+| 2026-12-30 | [Beating Neural Nets with Code](./RSS_ff6b64ca32c8.md) | Hacker News Best | — | [↗](https://trinkle23897.github.io/beating-neural-nets/) |
 | 2026-12-29 | [为快速变化的模型而设计：管理 Amazon Bedrock 基础模型的生命周期终止 \| Amazon Web Services](./RAW_ca49649ba5.md) | AWS Artificial Intelligence | ★ 85 | [↗](https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/) |
 | 2026-12-29 | [独立开发者产品冷启动怎么做？从发布产品到获得第一批真实反馈](./RAW_59aec4ce49.md) | 阿里云开发者社区 | ★ 82 | [↗](https://developer.aliyun.com/article/1741188) |
 | 2026-12-29 | [I'm starting to feel like I need a lawyer present when talking to Claude](./RSS_0db7c372ded2.md) | Hacker News Best | — | [↗](https://twitter.com/dennisivy11/status/2137618379943084101) |
