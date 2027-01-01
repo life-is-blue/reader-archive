@@ -1,13 +1,35 @@
-# Reader Archive · 2026-12 (560 篇)
+# Reader Archive · 2026-12 (582 篇)
 
 | 日期 | 标题 | 来源 | 评分 | 原文 |
 | :--- | :--- | :--- | :---: | :---: |
+| 2026-12-31 | [US enacts first law banning prediction market contracts tied to war, terrorism](./RSS_0c278101a19c.md) | Hacker News Best | — | [↗](https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html) |
+| 2026-12-31 | [What do people do all day?](./RSS_1120ae548ea4.md) | Hacker News Best | — | [↗](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/) |
+| 2026-12-31 | [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](./RSS_16475392b2f2.md) | Hacker News Best | — | [↗](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) |
+| 2026-12-31 | [Computer, Please](./RSS_2f9210996fed.md) | Hacker News Best | — | [↗](https://computerplease.dev/) |
+| 2026-12-31 | [Grok 5](./RSS_5298cbdfe27d.md) | Hacker News Best | — | [↗](https://spacexsi.com/news/grok-5) |
+| 2026-12-31 | [Request Your Claude Data](./RSS_7ea54c33347e.md) | Hacker News Best | — | [↗](https://declauding.org/) |
+| 2026-12-31 | [Most frontier labs are tracking you, and you cannot stop them](./RSS_897d368645ec.md) | Hacker News Best | — | [↗](https://awfulaitools.com/blog) |
+| 2026-12-31 | [WhatsApp's metadata collection undermines end-to-end encryption](./RSS_8e71a108d4db.md) | Hacker News Best | — | [↗](https://symbolic.software/blog/2026-12-30-whatsapp/) |
+| 2026-12-31 | [Grok 5 and River-1-Base](./RSS_a1d4f06e3b5d.md) | Simon Willison's Weblog | — | [↗](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) |
+| 2026-12-31 | [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](./RSS_bba9b0b781ba.md) | Hacker News Best | — | [↗](https://twitter.com/thdxr/status/2138493207973376212) |
+| 2026-12-31 | [Performance Prompts](./RSS_c2bb472e8c0b.md) | Hacker News Best | — | [↗](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) |
+| 2026-12-31 | [Tell HN: Opus 5.5 is aggressively checking licenses](./RSS_ce96ce70e155.md) | Hacker News Best | — | [↗](https://news.ycombinator.com/item?id=51139671) |
+| 2026-12-31 | [ChatGPT Desktop uploads local code with training and analytics off](./RSS_db686679e2f9.md) | Hacker News Best | — | [↗](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) |
+| 2026-12-31 | [River-1-Base: 2.66T-parameter open-weight model](./RSS_dffbcd69ed01.md) | Hacker News Best | — | [↗](https://river.ai/river-1-base) |
+| 2026-12-31 | [unkernel](./RSS_e1ebf6e7e7b6.md) | Simon Willison's Weblog | — | [↗](https://simonwillison.net/2026/Dec/31/unkernel/) |
+| 2026-12-31 | [Tell HN: Happy New Year](./RSS_e7485aa1a55a.md) | Hacker News Best | — | [↗](https://news.ycombinator.com/item?id=51130763) |
+| 2026-12-31 | [Claude Sift Beacon Evidence](./RSS_eea0ff413697.md) | Hacker News Best | — | [↗](https://github.com/DavidBellamy/claude-sift-beacon-evidence) |
+| 2026-12-31 | [Every new Democrat in the House has campaign money from people at Anthropic](./RSS_f2d6a67bfb54.md) | Hacker News Best | — | [↗](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic) |
+| 2026-12-31 | [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](./RSS_f32c193eb55c.md) | Hacker News Best | — | [↗](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) |
+| 2026-12-31 | [4chan has now banned real pornography site-wide](./RSS_f814c1126b7e.md) | Hacker News Best | — | [↗](https://news.ycombinator.com/item?id=51131916) |
 | 2026-12-30 | [Quoting Helen Toner](./RSS_05f2e87fce12.md) | Simon Willison's Weblog | — | [↗](https://simonwillison.net/2026/Dec/30/helen-toner/) |
 | 2026-12-30 | [Shrooms.md – recreational drugs for your agent](./RSS_1f71e3854dd5.md) | Hacker News Best | — | [↗](https://github.com/xraymemory/shrooms.md) |
 | 2026-12-30 | [SpaceX used Anthropic AI to train Grok](./RSS_2eedc39aae22.md) | Hacker News Best | — | [↗](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) |
+| 2026-12-30 | [Cryptographic Algorithm Transitions](./RSS_49c1761fc654.md) | Hacker News Best | — | [↗](https://csrc.nist.gov/projects/crypto-transitions) |
 | 2026-12-30 | [Jarvis](./RSS_6ab88be4c35c.md) | Simon Willison's Weblog | — | [↗](https://simonwillison.net/2026/Dec/30/jarvis/) |
 | 2026-12-30 | [How LLMs work, an intuitive and visual guide](./RSS_705a67ce31a5.md) | Hacker News Best | — | [↗](https://www.jonathanlhuang.com/llms/) |
 | 2026-12-30 | [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](./RSS_7d665f009faa.md) | Hacker News Best | — | [↗](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) |
+| 2026-12-30 | [RSS is the modern web at a more sensible pace](./RSS_7e01014b3817.md) | Hacker News Best | — | [↗](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) |
 | 2026-12-30 | [A list of websites that are closed for the holidays](./RSS_7fe94fd60f5f.md) | Hacker News Best | — | [↗](https://www.adriankrebs.ch/blog/holiday-shutdowns/) |
 | 2026-12-30 | [Quoting Amos Wenger](./RSS_8637316a3411.md) | Simon Willison's Weblog | — | [↗](https://simonwillison.net/2026/Dec/30/amos-wenger/) |
 | 2026-12-30 | [Ladybird is now available for Windows](./RSS_d0e6d8e272db.md) | Hacker News Best | — | [↗](https://ladybird.org/posts/windows-alpha/) |
